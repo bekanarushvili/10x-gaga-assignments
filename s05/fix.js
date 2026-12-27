@@ -16,6 +16,7 @@ if (total >= 91) {
 }
 
 let bonus = 5;
+bonus = bonus + 1;
 
 console.log(`ბონუსი: ${bonus}`);
 console.log("ქულა: " + total);
